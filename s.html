@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MBAG Foundation - Fixed Navbar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #000;
+            color: white;
+            padding-top: 80px; /* Account for fixed header */
+        }
+
+        .container {
+            margin: 0 auto;
+            padding: 0 20px;
+            max-width: 1200px;
+        }
+
+        /* Header */
+        header {
+            background: rgba(0, 0, 0, 0.95);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 193, 7, 0.2);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .logo img {
+            height: 64px;
+            width: auto;
+        }
+
+        /* Navigation right side container */
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            margin: 0;
+        }
+
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #ffc107;
+        }
+
+        .cta-btn {
+            background: #ffc107;
+            color: #000;
+            padding: 0.75rem 1.5rem;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+
+        .cta-btn:hover {
+            background: #e6ac00;
+        }
+
+        /* Demo content */
+        .demo-content {
+            padding: 2rem 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <a href="#">
+                    <img src="https://via.placeholder.com/138x64/ffc107/000000?text=MBAG" 
+                         alt="MBAG FOUNDATION LOGO" 
+                         width="138" 
+                         height="64">
+                </a>
+            </div>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#projects">Strategic Projects</a></li>
+                    <li><a href="#involved">Get Involved</a></li>
+                    <li><a href="#give">Ways to Give</a></li>
+                </ul>
+                <a href="#contact" class="cta-btn">CONTACT US</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="demo-content container">
+        <h1>Navigation Fixed</h1>
+        <p>Your navigation links and contact button should now be on the same line.</p>
+    </div>
+</body>
+</html>
